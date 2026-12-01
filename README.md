@@ -36,7 +36,7 @@ The Shift key directly controls this central mechanic.
 
 ## Play
 
-The Web build has been tested in a browser. A link to the playable itch.io version will be added after publication.
+[Play Polarity Shift in your browser](https://christian-lavelli.itch.io/polarity-shift)
 
 Keyboard and mouse are required.
 
