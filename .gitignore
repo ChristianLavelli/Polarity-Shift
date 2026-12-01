@@ -1,0 +1,60 @@
+# Unity-generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Build output
+/[Bb]uild/
+/[Bb]uilds/
+
+# IDE-generated files
+/.vs/
+/.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Unity crash reports
+sysinfo.txt
+
+# Third-party packages: excluded pending redistribution review
+/Assets/ImportedPackages/
+/Assets/ImportedPackages.meta
+
+# External models and animations, including their importer metadata
+/Assets/**/*.[fF][bB][xX]
+/Assets/**/*.[fF][bB][xX].meta
+
+# Edited third-party audio
+/Assets/Audio/UI/UIHover_Padded.wav
+/Assets/Audio/UI/UIHover_Padded.wav.meta
+
+# Edited third-party turret textures
+/Assets/Textures/Enemies/Turrets/Turret_1a_Negative_Albedo.png
+/Assets/Textures/Enemies/Turrets/Turret_1a_Negative_Albedo.png.meta
+/Assets/Textures/Enemies/Turrets/Turret_1b_Negative_Albedo.png
+/Assets/Textures/Enemies/Turrets/Turret_1b_Negative_Albedo.png.meta
+
+# Temporary file inventory
+/remaining-assets.txt
