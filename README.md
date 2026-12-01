@@ -1,120 +1,78 @@
-\# Polarity Shift
+# Polarity Shift
 
+**Shift your polarity. Change your approach. Survive the facility.**
 
+A single-player sci-fi action game created by **Christian Lavelli** for **Game Off 2026**, exploring the theme **SHIFT** through positive and negative polarity.
 
-A single-player sci-fi action game created for Game Off 2026,
+Switch polarity to pass through matching barriers and fire opposite-polarity shots to damage enemies. Combine shooting, cover, stealth takedowns, and melee attacks across three levels.
 
-interpreting the theme SHIFT through positive and negative polarity.
+## Gameplay
 
+- **Polarity switching:** Change between positive and negative polarity to navigate barriers and fight enemies.
+- **Combat and stealth:** Confront robots, turrets, and drones, or approach carefully and use stealth takedowns.
+- **Rechargeable weapons:** Manage a shared battery reserve for both shot polarities.
+- **Supercharge pickups:** Refill your battery and gain eight seconds of shooting without consuming charges.
+- **Environmental interactions:** Climb ladders, clear the final level's fog, and reach the final terminal.
 
+## Controls
 
-Switch polarity to pass through matching barriers and fire
+| Input | Action |
+| --- | --- |
+| WASD / Arrow keys | Move |
+| Mouse | Aim |
+| Left mouse button | Shoot |
+| Shift | Switch polarity |
+| Q | Melee attack |
+| E | Interact: cover, stealth takedowns, ladders, and terminal |
+| P | Pause / Resume |
 
-opposite-polarity shots to damage enemies. Use cover, stealth,
+Melee attacks damage enemies regardless of polarity. Contextual prompts indicate when interactions are available.
 
-and melee attacks to survive three levels.
+## Theme: SHIFT
 
+Shifting polarity changes how the player interacts with enemies and barriers. Matching a barrier's polarity allows passage, while opposite-polarity shots damage enemies.
 
+The Shift key directly controls this central mechanic.
 
-\## Controls
+## Play
 
+The Web build has been tested in a browser. A link to the playable itch.io version will be added after publication.
 
+Keyboard and mouse are required.
 
-\- WASD / Arrow keys: Move
+## Built With
 
-\- Mouse: Aim
+| Technology | Use |
+| --- | --- |
+| Unity 6.3 LTS — `6000.3.27f1` | Game engine |
+| Universal Render Pipeline | Rendering and visual effects |
+| Unity Input System | Player input |
+| AI Navigation | Enemy navigation |
+| Animation Rigging | Character aiming and poses |
+| C# / ShaderLab / HLSL | Gameplay systems and custom rendering |
 
-\- Left mouse button: Shoot
+## Source Project
 
-\- Shift: Switch polarity
+The repository includes:
 
-\- Q: Melee attack
+- Gameplay and UI scripts.
+- A custom fog navigation outline shader and Renderer Feature.
+- Scenes and gameplay prefabs.
+- Animator Controllers and Avatar Masks.
+- Unity package dependencies and project settings.
 
-\- E: Contextual interaction, including cover, stealth takedowns,
+**External assets are required to restore the complete Unity project.**
 
-&#x20; ladders, and the final terminal
+Third-party asset packages, external FBX models and animations, and selected edited audio and texture files are excluded. Opening the project without these dependencies will produce missing references.
 
-\- P: Pause / Resume
+Restoring the assets may require manually reassigning references, particularly where their GUIDs differ. The repository has not been verified as a standalone, reproducible build.
 
+These source exclusions do not affect the separately distributed playable Web build.
 
+## Credits
 
-Energy pickups refill the weapon battery and temporarily allow
+**Game development:** Christian Lavelli.
 
-shooting without consuming charges.
+The game uses third-party environment art, character models, animations, UI assets, and audio. Asset credits are available in the game's Credits menu.
 
-
-
-\## Technology
-
-
-
-\- Unity 6.3 LTS — 6000.3.27f1
-
-\- Universal Render Pipeline
-
-\- Unity Input System
-
-\- AI Navigation
-
-\- Animation Rigging
-
-\- Web build
-
-
-
-\## Repository contents
-
-
-
-This repository contains gameplay source code, a custom fog outline
-
-shader, scenes, prefabs, Animator Controllers, and project settings.
-
-
-
-Third-party asset packages, external FBX models and animations,
-
-and selected edited audio and texture files are omitted.
-
-
-
-This is not a self-contained playable Unity project. Opening it
-
-without its external dependencies will result in missing references.
-
-Restoring those dependencies may require reassigning references,
-
-especially where asset GUIDs differ.
-
-
-
-The playable Web version will be linked here after publication.
-
-
-
-\## Third-party assets
-
-
-
-The game uses third-party environment art, character models,
-
-animations, UI assets, and audio. These assets belong to their
-
-respective creators and are subject to their own licences.
-
-
-
-Their omission from this repository does not affect the separately
-
-distributed playable build. In-game credits identify the asset
-
-creators used by the game.
-
-
-
-\## Development
-
-
-
-Created by Christian Lavelli for Game Off 2026.
-
+Third-party content remains subject to its respective licences. Any third-party files included in this repository retain their applicable licence and attribution requirements.
